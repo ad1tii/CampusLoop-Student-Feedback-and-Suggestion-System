@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account Settings - CampusLoop</title>
+    <link rel="stylesheet" href="css/app.css?v=password-visibility-layout">
+</head>
+<body data-server-phase4="true">
+    <header class="app-header">
+        <div class="app-logo"><div class="logo-icon">CL</div><h2>CampusLoop</h2></div>
+        <nav class="app-nav">
+            <a href="dashboard.jsp">Dashboard</a>
+            <a href="profile.html">Profile</a>
+        </nav>
+        <a href="logout" class="logout-btn">Logout</a>
+    </header>
+    <main class="page-container">
+        <div class="page-title">
+            <h1>Account Settings</h1>
+            <p>Manage your sign-in details securely.</p>
+        </div>
+        <div class="settings-grid">
+            <section class="form-card settings-card">
+                <h2>Change Username</h2>
+                <p class="settings-description">Choose a unique username for signing in.</p>
+                <form id="usernameForm">
+                    <div class="form-group">
+                        <label for="newUsername">New username</label>
+                        <input id="newUsername" name="username" type="text"
+                               maxlength="50" autocomplete="username" required>
+                    </div>
+                    <button class="form-submit" type="submit">Update Username</button>
+                </form>
+            </section>
+            <section class="form-card settings-card">
+                <h2>Change Password</h2>
+                <p class="settings-description">Confirm your current password to set a new one.</p>
+                <form id="passwordForm">
+                <div class="form-group">
+                    <label for="currentPassword">Current password</label>
+                    <input id="currentPassword" name="currentPassword" type="password"
+                           autocomplete="current-password" required>
+                </div>
+                <div class="form-group">
+                    <label for="newPassword">New password</label>
+                    <input id="newPassword" name="newPassword" type="password"
+                           minlength="6" maxlength="128" autocomplete="new-password" required>
+                </div>
+                <div class="form-group">
+                    <label for="confirmPassword">Confirm new password</label>
+                    <input id="confirmPassword" name="confirmPassword" type="password"
+                           minlength="6" maxlength="128" autocomplete="new-password" required>
+                </div>
+                <button class="form-submit" type="submit">Update Password</button>
+                </form>
+            </section>
+        </div>
+        <a class="settings-back-link" href="profile.html">&larr; Back to Profile</a>
+    </main>
+    <footer class="app-footer">CampusLoop — Student Feedback &amp; Suggestion System</footer>
+    <script src="js/script.js?v=database-backed-phase4-password-visibility"></script>
+    <script src="js/phase4.js?v=student-profile-settings"></script>
+</body>
+</html>

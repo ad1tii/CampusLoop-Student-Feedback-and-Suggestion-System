@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile - CampusLoop</title>
+    <link rel="stylesheet" href="css/app.css?v=student-profile-layout">
+</head>
+<body data-server-phase4="true">
+    <header class="app-header">
+        <div class="app-logo"><div class="logo-icon">CL</div><h2>CampusLoop</h2></div>
+        <nav class="app-nav">
+            <a href="dashboard.jsp">Dashboard</a>
+            <a href="feedback.html">Feedback</a>
+            <a href="my-feedback.html">My Feedback</a>
+            <a href="analytics.html">Analytics</a>
+            <a href="profile.html" class="active">Profile</a>
+        </nav>
+        <a href="logout" class="logout-btn">Logout</a>
+    </header>
+    <main class="page-container">
+        <div class="page-title">
+            <h1>Student Profile</h1>
+            <p>Your personal and account details in CampusLoop.</p>
+        </div>
+        <section class="profile-identity-card" aria-label="Student identity">
+            <div class="profile-avatar" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false">
+                    <path d="M12 12a4.25 4.25 0 1 0 0-8.5 4.25 4.25 0 0 0 0 8.5Zm0 2c-4.14 0-7.5 2.13-7.5 4.75V21h15v-2.25C19.5 16.13 16.14 14 12 14Z"/>
+                </svg>
+            </div>
+            <div class="profile-identity">
+                <span class="profile-eyebrow">STUDENT PROFILE</span>
+                <h2 id="profileFullName">Loading profile...</h2>
+                <p>Student ID <strong id="profileStudentId">—</strong></p>
+            </div>
+            <a class="profile-settings-button" href="settings.html">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="M19.14 12.94c.04-.31.06-.62.06-.94s-.02-.63-.07-.94l2.03-1.58a.5.5 0 0 0 .12-.64l-1.92-3.32a.5.5 0 0 0-.61-.22l-2.39.96a7.2 7.2 0 0 0-1.63-.95l-.36-2.54A.49.49 0 0 0 13.87 2h-3.74a.49.49 0 0 0-.49.42L9.28 4.96c-.59.23-1.14.55-1.63.95l-2.39-.96a.5.5 0 0 0-.61.22L2.73 8.49a.5.5 0 0 0 .12.64l2.03 1.58c-.05.31-.08.63-.08.95s.03.63.08.94l-2.03 1.58a.5.5 0 0 0-.12.64l1.92 3.32c.12.21.37.3.61.22l2.39-.96c.49.4 1.04.72 1.63.95l.36 2.54c.04.24.24.42.49.42h3.74c.25 0 .45-.18.49-.42l.36-2.54c.59-.23 1.14-.55 1.63-.95l2.39.96c.24.09.49 0 .61-.22l1.92-3.32a.5.5 0 0 0-.12-.64l-2.02-1.58ZM12 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7Z"/>
+                </svg>
+                <span>Settings</span>
+            </a>
+        </section>
+        <div class="profile-details-grid">
+            <section class="content-card profile-details-card">
+                <div class="profile-card-heading">
+                    <div>
+                        <h2>Personal Details</h2>
+                        <p>Your registered contact information</p>
+                    </div>
+                </div>
+                <dl class="profile-detail-list">
+                    <div>
+                        <dt>Full name</dt>
+                        <dd id="profileDetailFullName">—</dd>
+                    </div>
+                    <div>
+                        <dt>Email address</dt>
+                        <dd id="profileEmail">—</dd>
+                    </div>
+                </dl>
+            </section>
+            <section class="content-card profile-details-card">
+                <div class="profile-card-heading">
+                    <div>
+                        <h2>Account Details</h2>
+                        <p>Your CampusLoop sign-in information</p>
+                    </div>
+                </div>
+                <dl class="profile-detail-list">
+                    <div>
+                        <dt>Username</dt>
+                        <dd id="profileUsername">—</dd>
+                    </div>
+                    <div>
+                        <dt>Account type</dt>
+                        <dd>Student</dd>
+                    </div>
+                </dl>
+            </section>
+        </div>
+    </main>
+    <footer class="app-footer">CampusLoop — Student Feedback &amp; Suggestion System</footer>
+    <script src="js/script.js?v=database-backed-phase4"></script>
+    <script src="js/phase4.js?v=student-profile-settings"></script>
+</body>
+</html>

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login - CampusLoop</title>
+
+    <link rel="stylesheet" href="css/app.css?v=password-visibility-layout">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="app-header">
+
+        <div class="app-logo">
+            <div class="logo-icon">CL</div>
+            <h2>CampusLoop</h2>
+        </div>
+
+        <nav class="app-nav">
+        </nav>
+
+        <a href="register.html" class="logout-btn">
+            Register
+        </a>
+
+    </header>
+
+    <main class="page-container">
+
+        <div class="page-title">
+            <h1>Login</h1>
+            <p>
+                Sign in to access your CampusLoop account.
+            </p>
+        </div>
+
+        <div class="form-card">
+
+            <h2>Student Login</h2>
+
+            <form id="loginForm">
+
+                <div class="form-group">
+                    <label for="username">
+                        Username
+                    </label>
+
+                    <input
+                        type="text"
+                        id="username"
+                        name="username"
+                        placeholder="Enter your username"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="password">
+                        Password
+                    </label>
+
+                    <input
+                        type="password"
+                        id="password"
+                        name="password"
+                        placeholder="Enter your password"
+                        required
+                    >
+                </div>
+
+                <button
+                    type="submit"
+                    class="form-submit">
+                    Login
+                </button>
+
+            </form>
+
+            <div class="page-link">
+                Don't have an account?
+                <a href="register.html">
+                    Register
+                </a>
+            </div>
+
+            <div class="page-link">
+                Authorized personnel?
+                <a href="admin-login.html">
+                    Admin Login
+                </a>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="app-footer">
+        CampusLoop — Student Feedback & Suggestion System
+    </footer>
+
+    <script src="js/script.js?v=password-visibility-layout"></script>
+
+</body>
+
+</html>

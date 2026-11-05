@@ -1,0 +1,589 @@
+/* ==============================
+   GENERAL
+============================== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f7f9;
+    color: #17233c;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* ==============================
+   INTERNAL PAGE HEADER
+============================== */
+
+.app-header {
+    height: 64px;
+    padding: 0 25px;
+
+    display: flex;
+    align-items: center;
+
+    background-color: white;
+    border-bottom: 1px solid #e3e8ed;
+}
+
+.app-logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    margin-right: 35px;
+}
+
+.logo-icon {
+    width: 34px;
+    height: 34px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 7px;
+
+    background-color: #173b57;
+    color: white;
+
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.app-logo h2 {
+    margin: 0;
+
+    font-size: 17px;
+    color: #173b57;
+}
+
+.app-nav {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.app-nav a {
+    padding: 8px 11px;
+
+    color: #68778a;
+    font-size: 13px;
+
+    border-radius: 5px;
+}
+
+.app-nav a:hover,
+.app-nav a.active {
+    background-color: #eaf4f5;
+    color: #0d7c86;
+}
+
+/* Push logout all the way right */
+
+.logout-btn {
+    margin-left: auto;
+
+    padding: 7px 12px;
+
+    border: 1px solid #d7dfe6;
+    border-radius: 5px;
+
+    color: #8a4b4b;
+    background-color: white;
+
+    font-size: 13px;
+}
+
+.logout-btn:hover {
+    background-color: #fff3f3;
+}
+
+
+/* ==============================
+   PAGE LAYOUT
+============================== */
+
+.page-container {
+    width: 90%;
+    max-width: 1050px;
+
+    margin: 35px auto 60px;
+}
+
+.page-title {
+    margin-bottom: 22px;
+}
+
+.page-title h1 {
+    margin: 0 0 6px;
+
+    font-size: 27px;
+    color: #17233c;
+}
+
+.page-title p {
+    margin: 0;
+
+    color: #748196;
+    font-size: 13px;
+}
+
+
+/* ==============================
+   FORM CARD
+============================== */
+
+.form-card {
+    width: 100%;
+    max-width: 760px;
+
+    margin: 0 auto;
+
+    padding: 30px;
+
+    background-color: white;
+
+    border: 1px solid #e1e7ec;
+    border-radius: 9px;
+
+    box-shadow: 0 5px 18px rgba(23, 59, 87, 0.05);
+}
+
+.form-card h2 {
+    margin-top: 0;
+    margin-bottom: 20px;
+
+    font-size: 19px;
+}
+
+.form-group {
+    margin-bottom: 17px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.form-group label {
+    display: block;
+
+    margin-bottom: 6px;
+
+    color: #435166;
+
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+
+    padding: 10px 11px;
+
+    border: 1px solid #d5dde5;
+    border-radius: 6px;
+
+    background-color: white;
+
+    outline: none;
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+}
+
+.form-group textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #0d7c86;
+}
+
+.form-submit {
+    padding: 10px 20px;
+
+    border: none;
+    border-radius: 6px;
+
+    background-color: #0d7c86;
+    color: white;
+
+    font-size: 13px;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+.form-submit:hover {
+    background-color: #096a73;
+}
+
+
+/* ==============================
+   SMALL LINK
+============================== */
+
+.page-link {
+    margin-top: 17px;
+
+    text-align: center;
+
+    color: #748196;
+    font-size: 13px;
+}
+
+.page-link a {
+    color: #0d7c86;
+    font-weight: bold;
+}
+
+
+/* ==============================
+   LOGIN / REGISTER CARD
+============================== */
+
+.auth-card {
+    max-width: 500px;
+    margin: 0 auto;
+
+    padding: 30px;
+
+    background-color: white;
+
+    border: 1px solid #e1e7ec;
+    border-radius: 9px;
+
+    box-shadow: 0 5px 18px rgba(23, 59, 87, 0.05);
+}
+
+.auth-card h2 {
+    margin-top: 0;
+    margin-bottom: 6px;
+
+    font-size: 21px;
+}
+
+.auth-card .description {
+    margin-bottom: 25px;
+
+    color: #748196;
+    font-size: 13px;
+}
+
+
+/* ==============================
+   DASHBOARD
+============================== */
+
+.dashboard-grid {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 12px;
+
+    margin-bottom: 22px;
+}
+
+.stat-card {
+    padding: 18px;
+
+    background-color: white;
+
+    border: 1px solid #e1e7ec;
+    border-radius: 8px;
+}
+
+.stat-card span {
+    display: block;
+
+    color: #748196;
+    font-size: 12px;
+}
+
+.stat-card strong {
+    display: block;
+
+    margin-top: 7px;
+
+    font-size: 25px;
+    color: #173b57;
+}
+
+.dashboard-actions {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 14px;
+}
+
+.action-card {
+    padding: 20px;
+
+    background-color: white;
+
+    border: 1px solid #e1e7ec;
+    border-radius: 8px;
+
+    color: #17233c;
+}
+
+.action-card:hover {
+    border-color: #0d7c86;
+}
+
+.action-card h3 {
+    margin: 0 0 7px;
+
+    font-size: 16px;
+}
+
+.action-card p {
+    margin: 0;
+
+    color: #748196;
+
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+
+/* ==============================
+   FEEDBACK STATUS
+============================== */
+
+.feedback-card {
+    padding: 22px;
+    margin-bottom: 15px;
+
+    background-color: white;
+
+    border: 1px solid #e1e7ec;
+    border-radius: 8px;
+}
+
+.feedback-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.feedback-header h3 {
+    margin: 0;
+
+    font-size: 17px;
+}
+
+.status {
+    padding: 5px 9px;
+
+    border-radius: 15px;
+
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.status.review {
+    background-color: #fff4d9;
+    color: #916d17;
+}
+
+.status.progress {
+    background-color: #e1f1f3;
+    color: #0d6f77;
+}
+
+.status.resolved {
+    background-color: #e4f3e9;
+    color: #35764f;
+}
+
+.feedback-details {
+    margin-top: 15px;
+
+    color: #68778a;
+
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+
+/* ==============================
+   STATUS TIMELINE
+============================== */
+
+.timeline {
+    margin-top: 25px;
+}
+
+.timeline-item {
+    position: relative;
+
+    padding: 0 0 22px 28px;
+}
+
+.timeline-item::before {
+    content: "";
+
+    position: absolute;
+
+    left: 6px;
+    top: 5px;
+
+    width: 9px;
+    height: 9px;
+
+    border-radius: 50%;
+
+    background-color: #0d7c86;
+}
+
+.timeline-item::after {
+    content: "";
+
+    position: absolute;
+
+    left: 10px;
+    top: 15px;
+
+    width: 1px;
+    height: calc(100% - 8px);
+
+    background-color: #d6e0e5;
+}
+
+.timeline-item:last-child::after {
+    display: none;
+}
+
+.timeline-item h4 {
+    margin: 0 0 4px;
+
+    font-size: 13px;
+}
+
+.timeline-item p {
+    margin: 0;
+
+    color: #748196;
+
+    font-size: 12px;
+}
+
+
+/* ==============================
+   ANALYTICS
+============================== */
+
+.analytics-grid {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 12px;
+
+    margin-bottom: 20px;
+}
+
+.analytics-card {
+    padding: 18px;
+
+    background-color: white;
+
+    border: 1px solid #e1e7ec;
+    border-radius: 8px;
+}
+
+.analytics-card span {
+    color: #748196;
+    font-size: 12px;
+}
+
+.analytics-card strong {
+    display: block;
+
+    margin-top: 7px;
+
+    font-size: 24px;
+}
+
+.chart-card {
+    padding: 25px;
+
+    background-color: white;
+
+    border: 1px solid #e1e7ec;
+    border-radius: 8px;
+}
+
+.chart-card h3 {
+    margin-top: 0;
+}
+
+
+/* ==============================
+   FOOTER
+============================== */
+
+.app-footer {
+    padding: 20px;
+
+    border-top: 1px solid #e3e8ed;
+
+    background-color: white;
+
+    text-align: center;
+
+    color: #7b8796;
+
+    font-size: 11px;
+}
+
+
+/* ==============================
+   MOBILE
+============================== */
+
+@media (max-width: 800px) {
+
+    .app-header {
+        padding: 0 12px;
+    }
+
+    .app-logo {
+        margin-right: 10px;
+    }
+
+    .app-nav {
+        display: none;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard-grid,
+    .analytics-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .dashboard-actions {
+        grid-template-columns: 1fr;
+    }
+}

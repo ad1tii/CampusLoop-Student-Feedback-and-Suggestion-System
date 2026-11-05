@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Feedback - CampusLoop</title>
+
+    <link rel="stylesheet" href="css/app.css">
+</head>
+
+<body data-server-phase4="true">
+
+    <!-- Header -->
+    <header class="app-header">
+
+        <div class="app-logo">
+            <div class="logo-icon">CL</div>
+            <h2>CampusLoop</h2>
+        </div>
+
+        <nav class="app-nav">
+
+            <a href="dashboard.html">
+                Dashboard
+            </a>
+
+            <a href="feedback.html">
+                Feedback
+            </a>
+
+            <a href="my-feedback.html" class="active">
+                My Feedback
+            </a>
+
+            <a href="analytics.html">
+                Analytics
+            </a>
+            <a href="profile.html">
+                Profile
+            </a>
+
+        </nav>
+
+        <a href="logout" class="logout-btn">
+            Logout
+        </a>
+
+    </header>
+
+
+    <!-- My Feedback -->
+    <main class="page-container">
+
+        <div class="page-title">
+
+            <h1>My Feedback</h1>
+
+            <p>
+                View your submitted feedback and follow its progress.
+            </p>
+
+        </div>
+
+
+        <!-- Real feedback will be inserted here -->
+        <div id="myFeedbackList">
+
+            <div class="feedback-card">
+
+                <h3>No feedback submitted yet</h3>
+
+                <p class="feedback-details">
+                    You have not submitted any feedback or suggestions.
+                </p>
+
+                <a href="feedback.html" class="form-submit">
+                    Submit Feedback
+                </a>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <footer class="app-footer">
+
+        CampusLoop — Student Feedback & Suggestion System
+
+    </footer>
+    <script src="js/script.js?v=database-backed-phase4"></script>
+    <script src="js/phase4.js?v=1"></script>
+
+</body>
+
+</html>

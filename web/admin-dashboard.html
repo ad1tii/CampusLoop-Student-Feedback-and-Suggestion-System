@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Dashboard - CampusLoop</title>
+
+    <link rel="stylesheet" href="css/app.css">
+</head>
+
+<body data-server-phase4="true">
+
+    <!-- Header -->
+    <header class="app-header">
+
+        <div class="app-logo">
+
+            <div class="logo-icon">CL</div>
+
+            <h2>CampusLoop</h2>
+
+        </div>
+
+
+        <nav class="app-nav">
+
+            <a href="admin-dashboard.html" class="active">
+                Dashboard
+            </a>
+
+            <a href="admin-feedback.html">
+                Feedback
+            </a>
+
+            <a href="admin-analytics.html">
+                Analytics
+            </a>
+
+        </nav>
+        <a href="logout" 
+           class="logout-btn" 
+           id="adminLogoutBtn">
+
+            Logout
+
+         </a>
+
+    </header>
+
+
+    <!-- Admin Dashboard -->
+    <main class="page-container">
+
+        <div class="page-title">
+
+            <h1>Admin Dashboard</h1>
+
+            <p>
+                Review and manage student feedback.
+            </p>
+
+        </div>
+
+        <!-- Statistics -->
+        <div class="dashboard-grid">
+
+            <div class="stat-card">
+
+                <span>Total Feedback</span>
+
+                <strong id="adminTotalFeedback">
+                    0
+                </strong>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <span>Under Review</span>
+
+                <strong id="adminReviewFeedback">
+                    0
+                </strong>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <span>In Progress</span>
+
+                <strong id="adminProgressFeedback">
+                    0
+                </strong>
+
+            </div>
+
+            <div class="stat-card">
+
+                <span>Acknowledged</span>
+
+                <strong id="adminAcknowledgedFeedback">0</strong>
+
+            </div>
+
+            <div class="stat-card">
+
+                <span>Implemented</span>
+
+                <strong id="adminImplementedFeedback">0</strong>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <span>Resolved</span>
+
+                <strong id="adminResolvedFeedback">
+                    0
+                </strong>
+
+            </div>
+
+        </div>
+
+
+        <!-- Feedback Management -->
+        <div class="content-card recent-section">
+
+            <div class="recent-header">
+
+                <div>
+
+                    <h2>Recent Feedback</h2>
+
+                    <p>
+                        Student submissions requiring attention.
+                    </p>
+
+                </div>
+
+                <a href="admin-feedback.html">
+                    View All
+                </a>
+
+            </div>
+
+
+            <div id="adminRecentFeedback">
+
+                <div class="recent-empty">
+
+                    <p>
+                        No feedback has been submitted yet.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <footer class="app-footer">
+
+        CampusLoop — Admin Panel
+        <br>
+        Student Feedback & Suggestion System
+
+    </footer>
+    <script src="js/script.js?v=database-backed-phase4"></script>
+    <script src="js/phase4.js?v=admin-summary-alert"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Submit Feedback - CampusLoop</title>
+
+    <link rel="stylesheet" href="css/app.css">
+</head>
+
+<body data-server-phase4="true">
+
+    <header class="app-header">
+
+        <div class="app-logo">
+            <div class="logo-icon">CL</div>
+            <h2>CampusLoop</h2>
+        </div>
+
+        <nav class="app-nav">
+            <a href="dashboard.html">Dashboard</a>
+            <a href="feedback.html" class="active">Feedback</a>
+            <a href="my-feedback.html">My Feedback</a>
+            <a href="analytics.html">Analytics</a>
+            <a href="profile.html">Profile</a>
+        </nav>
+
+        <a href="logout" class="logout-btn">
+            Logout
+        </a>
+
+    </header>
+
+
+    <main class="page-container">
+
+        <div class="page-title">
+
+            <h1>Submit Feedback</h1>
+
+            <p>
+                Share a concern, suggestion or improvement idea.
+            </p>
+
+        </div>
+
+
+        <div class="form-card">
+
+            <h2>Feedback Details</h2>
+
+            <form id="feedbackForm">
+
+                <div class="form-group">
+
+                    <label for="feedbackType">
+                        Feedback Type
+                    </label>
+
+                    <select id="feedbackType" required>
+
+                        <option value="">
+                            Select type
+                        </option>
+
+                        <option value="Feedback">
+                            Feedback
+                        </option>
+
+                        <option value="Suggestion">
+                            Suggestion
+                        </option>
+
+                        <option value="Complaint">
+                            Complaint
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="category">
+                        Category
+                    </label>
+
+                    <select id="category" required>
+
+                        <option value="">
+                            Select category
+                        </option>
+
+                        <option value="Academics">
+                            Academics
+                        </option>
+
+                        <option value="Faculty">
+                            Faculty
+                        </option>
+
+                        <option value="Infrastructure">
+                            Infrastructure
+                        </option>
+
+                        <option value="Laboratory">
+                            Laboratory
+                        </option>
+
+                        <option value="Library">
+                            Library
+                        </option>
+
+                        <option value="Facilities">
+                            Facilities
+                        </option>
+
+                        <option value="Other">
+                            Other
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="title">
+                        Title
+                    </label>
+
+                    <input
+                        type="text"
+                        id="title"
+                        placeholder="Enter a short title"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="priority">
+                        Priority
+                    </label>
+
+                    <select id="priority" required>
+
+                        <option value="">
+                            Select priority
+                        </option>
+
+                        <option value="Low">
+                            Low
+                        </option>
+
+                        <option value="Medium">
+                            Medium
+                        </option>
+
+                        <option value="High">
+                            High
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="description">
+                        Description
+                    </label>
+
+                    <textarea
+                        id="description"
+                        placeholder="Describe your feedback or suggestion..."
+                        required
+                    ></textarea>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="solution">
+                        Suggested Solution
+                    </label>
+
+                    <textarea
+                        id="solution"
+                        placeholder="If you have a possible solution, describe it here..."
+                    ></textarea>
+
+                </div>
+
+
+                <button
+                    type="submit"
+                    class="form-submit">
+
+                    Submit Feedback
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </main>
+
+
+    <footer class="app-footer">
+
+        CampusLoop — Student Feedback & Suggestion System
+
+    </footer>
+    <script src="js/script.js?v=database-backed-phase4"></script>
+    <script src="js/phase4.js?v=1"></script>
+
+</body>
+
+</html>

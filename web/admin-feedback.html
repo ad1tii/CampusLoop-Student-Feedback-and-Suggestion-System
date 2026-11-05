@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Manage Feedback - CampusLoop</title>
+
+    <link rel="stylesheet" href="css/app.css?v=admin-feedback-spacing">
+</head>
+
+<body data-server-phase4="true">
+
+    <!-- Header -->
+    <header class="app-header">
+
+        <div class="app-logo">
+
+            <div class="logo-icon">CL</div>
+
+            <h2>CampusLoop</h2>
+
+        </div>
+
+
+        <nav class="app-nav">
+
+            <a href="admin-dashboard.html">
+                Dashboard
+            </a>
+
+            <a href="admin-feedback.html" class="active">
+                Feedback
+            </a>
+
+            <a href="admin-analytics.html">
+                Analytics
+            </a>
+
+        </nav>
+
+
+        <a href="logout"
+           class="logout-btn"
+           id="adminLogoutBtn">
+
+            Logout
+
+        </a>
+
+    </header>
+
+
+    <!-- Main Content -->
+    <main class="page-container admin-feedback-page">
+
+        <div class="page-title">
+
+            <h1>Manage Feedback</h1>
+
+            <p>
+                Review student submissions and manage their progress.
+            </p>
+
+        </div>
+
+
+        <!-- Filters -->
+        <div class="content-card filter-card">
+
+            <div class="form-row">
+
+                <div class="form-group">
+
+                    <label for="statusFilter">
+                        Status
+                    </label>
+
+                    <select id="statusFilter">
+
+                        <option value="All">
+                            All Status
+                        </option>
+
+                        <option value="Under Review">
+                            Under Review
+                        </option>
+
+                        <option value="In Progress">
+                            In Progress
+                        </option>
+
+                        <option value="Acknowledged">
+                            Acknowledged
+                        </option>
+
+                        <option value="Implemented">
+                            Implemented
+                        </option>
+
+                        <option value="Resolved">
+                            Resolved
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="feedbackTypeFilter">
+                        Feedback Type
+                    </label>
+
+                    <select id="feedbackTypeFilter">
+
+                        <option value="All">All Types</option>
+                        <option value="Feedback">Feedback</option>
+                        <option value="Suggestion">Suggestion</option>
+                        <option value="Complaint">Complaint</option>
+
+                    </select>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="categoryFilter">
+                        Subject Area
+                    </label>
+
+                    <select id="categoryFilter">
+
+                        <option value="All">
+                            All Categories
+                        </option>
+
+                        <option value="Academics">
+                            Academics
+                        </option>
+
+                        <option value="Faculty">
+                            Faculty
+                        </option>
+
+                        <option value="Infrastructure">
+                            Infrastructure
+                        </option>
+
+                        <option value="Laboratory">
+                            Laboratory
+                        </option>
+
+                        <option value="Library">
+                            Library
+                        </option>
+
+                        <option value="Facilities">
+                            Facilities
+                        </option>
+
+                        <option value="Other">
+                            Other
+                        </option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Feedback List -->
+        <div id="adminFeedbackList" class="admin-feedback-list">
+
+            <div class="feedback-card">
+
+                <h3>No feedback available</h3>
+
+                <p class="feedback-details">
+                    Student submissions will appear here.
+                </p>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <footer class="app-footer">
+
+        CampusLoop — Admin Panel
+        <br>
+        Student Feedback & Suggestion System
+
+    </footer>
+    <script src="js/script.js?v=database-backed-phase4"></script>
+    <script src="js/phase4.js?v=admin-feedback-spacing"></script>
+
+</body>
+
+</html>

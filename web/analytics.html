@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Analytics - CampusLoop</title>
+
+    <link rel="stylesheet" href="css/app.css">
+</head>
+
+<body data-server-phase4="true">
+
+    <!-- Header -->
+    <header class="app-header">
+
+        <div class="app-logo">
+
+            <div class="logo-icon">CL</div>
+
+            <h2>CampusLoop</h2>
+
+        </div>
+
+
+        <nav class="app-nav">
+
+            <a href="dashboard.html">
+                Dashboard
+            </a>
+
+            <a href="feedback.html">
+                Feedback
+            </a>
+
+            <a href="my-feedback.html">
+                My Feedback
+            </a>
+
+            <a href="analytics.html" class="active">
+                Analytics
+            </a>
+            <a href="profile.html">
+                Profile
+            </a>
+
+        </nav>
+
+
+        <a href="logout" class="logout-btn">
+            Logout
+        </a>
+
+    </header>
+
+
+    <!-- Analytics -->
+    <main class="page-container">
+
+        <div class="page-title">
+
+            <h1>Feedback Analytics</h1>
+
+            <p>
+                View feedback trends and resolution progress.
+            </p>
+
+        </div>
+
+
+        <!-- Summary Cards -->
+        <div class="analytics-grid">
+
+            <div class="analytics-card">
+
+                <span>Total Feedback</span>
+
+                <strong id="totalFeedback">
+                    0
+                </strong>
+
+            </div>
+
+
+            <div class="analytics-card">
+
+                <span>Under Review</span>
+
+                <strong id="reviewFeedback">
+                    0
+                </strong>
+
+            </div>
+
+
+            <div class="analytics-card">
+
+                <span>In Progress</span>
+
+                <strong id="progressFeedback">
+                    0
+                </strong>
+
+            </div>
+
+
+            <div class="analytics-card">
+
+                <span>Completed</span>
+
+                <strong id="resolvedFeedback">
+                    0
+                </strong>
+
+            </div>
+
+        </div>
+
+
+        <!-- Status Chart -->
+        <div class="chart-card">
+
+            <h3>Feedback Status</h3>
+
+            <p>
+                A simple view of the current feedback status.
+            </p>
+
+            <div class="simple-chart">
+
+                <div class="chart-row">
+
+                    <span>Under Review</span>
+
+                    <div class="chart-bar">
+                        <div
+                            id="reviewBar"
+                            class="chart-fill review-fill">
+                        </div>
+                    </div>
+
+                    <strong id="reviewPercent">
+                        0%
+                    </strong>
+
+                </div>
+
+
+                <div class="chart-row">
+
+                    <span>In Progress</span>
+
+                    <div class="chart-bar">
+                        <div
+                            id="progressBar"
+                            class="chart-fill progress-fill">
+                        </div>
+                    </div>
+
+                    <strong id="progressPercent">
+                        0%
+                    </strong>
+
+                </div>
+
+
+                <div class="chart-row">
+
+                    <span>Completed</span>
+
+                    <div class="chart-bar">
+                        <div
+                            id="resolvedBar"
+                            class="chart-fill resolved-fill">
+                        </div>
+                    </div>
+
+                    <strong id="resolvedPercent">
+                        0%
+                    </strong>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Resolution Trend -->
+        <div class="chart-card trend-card">
+
+            <h3>Unresolved Submissions</h3>
+
+            <p>
+                This section will show whether unresolved submissions
+                is increasing or decreasing over time.
+            </p>
+
+            <div class="trend-display">
+
+                <div class="trend-arrow" id="trendArrow">
+                    â€”
+                </div>
+
+                <div>
+
+                    <strong id="trendText">
+                        No data available
+                    </strong>
+
+                    <p id="trendDescription">
+                        Trend information will appear when feedback
+                        data is available.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Category Section -->
+        <div class="chart-card">
+
+            <h3>Feedback by Category</h3>
+
+            <p>
+                Category-wise feedback will be displayed here.
+            </p>
+
+            <div id="categoryChart">
+
+                <p class="empty-message">
+                    No feedback data available yet.
+                </p>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <footer class="app-footer">
+
+        CampusLoop — Student Feedback & Suggestion System
+
+    </footer>
+    <script src="js/script.js?v=database-backed-phase4"></script>
+    <script src="js/phase4.js?v=1"></script>
+
+</body>
+
+</html>

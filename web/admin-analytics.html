@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Analytics - CampusLoop</title>
+
+    <link rel="stylesheet" href="css/app.css">
+</head>
+
+<body data-server-phase4="true">
+
+    <!-- Header -->
+    <header class="app-header">
+
+        <div class="app-logo">
+
+            <div class="logo-icon">CL</div>
+
+            <h2>CampusLoop</h2>
+
+        </div>
+
+
+        <nav class="app-nav">
+
+            <a href="admin-dashboard.html">
+                Dashboard
+            </a>
+
+            <a href="admin-feedback.html">
+                Feedback
+            </a>
+
+            <a href="admin-analytics.html" class="active">
+                Analytics
+            </a>
+
+        </nav>
+
+
+        <a href="logout" class="logout-btn">
+            Logout
+        </a>
+
+    </header>
+
+
+    <!-- Admin Analytics -->
+    <main class="page-container">
+
+        <div class="page-title">
+
+            <h1>Admin Analytics</h1>
+
+            <p>
+                View overall feedback statistics and resolution progress.
+            </p>
+
+        </div>
+
+
+        <!-- Summary Cards -->
+        <div class="analytics-grid">
+
+            <div class="analytics-card">
+
+                <span>Total Feedback</span>
+
+                <strong id="adminTotalFeedback">0</strong>
+
+            </div>
+
+
+            <div class="analytics-card">
+
+                <span>Under Review</span>
+
+                <strong id="adminReviewFeedback">0</strong>
+
+            </div>
+
+
+            <div class="analytics-card">
+
+                <span>In Progress</span>
+
+                <strong id="adminProgressFeedback">0</strong>
+
+            </div>
+
+            <div class="analytics-card">
+
+                <span>Acknowledged</span>
+
+                <strong id="adminAcknowledgedFeedback">0</strong>
+
+            </div>
+
+            <div class="analytics-card">
+
+                <span>Implemented</span>
+
+                <strong id="adminImplementedFeedback">0</strong>
+
+            </div>
+
+
+            <div class="analytics-card">
+
+                <span>Resolved</span>
+
+                <strong id="adminResolvedFeedback">0</strong>
+
+            </div>
+
+        </div>
+
+
+        <!-- Status Distribution -->
+        <div class="chart-card">
+
+            <h3>Feedback Status Distribution</h3>
+
+            <p>
+                Current distribution of student feedback by status.
+            </p>
+
+
+            <div class="simple-chart">
+
+                <div class="chart-row">
+
+                    <span>Under Review</span>
+
+                    <div class="chart-bar">
+
+                        <div
+                            id="adminReviewBar"
+                            class="chart-fill review-fill"
+                            style="width: 0%;">
+                        </div>
+
+                    </div>
+
+                    <strong id="adminReviewPercent">0%</strong>
+
+                </div>
+
+                <div class="chart-row">
+
+                    <span>Acknowledged</span>
+
+                    <div class="chart-bar">
+
+                        <div
+                            id="adminAcknowledgedBar"
+                            class="chart-fill resolved-fill"
+                            style="width: 0%;">
+                        </div>
+
+                    </div>
+
+                    <strong id="adminAcknowledgedPercent">0%</strong>
+
+                </div>
+
+                <div class="chart-row">
+
+                    <span>Implemented</span>
+
+                    <div class="chart-bar">
+
+                        <div
+                            id="adminImplementedBar"
+                            class="chart-fill resolved-fill"
+                            style="width: 0%;">
+                        </div>
+
+                    </div>
+
+                    <strong id="adminImplementedPercent">0%</strong>
+
+                </div>
+
+
+                <div class="chart-row">
+
+                    <span>In Progress</span>
+
+                    <div class="chart-bar">
+
+                        <div
+                            id="adminProgressBar"
+                            class="chart-fill progress-fill"
+                            style="width: 0%;">
+                        </div>
+
+                    </div>
+
+                    <strong id="adminProgressPercent">0%</strong>
+
+                </div>
+
+
+                <div class="chart-row">
+
+                    <span>Resolved</span>
+
+                    <div class="chart-bar">
+
+                        <div
+                            id="adminResolvedBar"
+                            class="chart-fill resolved-fill"
+                            style="width: 0%;">
+                        </div>
+
+                    </div>
+
+                    <strong id="adminResolvedPercent">0%</strong>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Category Analysis -->
+        <div class="chart-card">
+
+            <h3>Feedback by Category</h3>
+
+            <p>
+                Number of feedback submissions received under each category.
+            </p>
+
+
+            <div class="simple-chart" id="adminCategoryChart">
+                <p class="empty-message">No feedback data available yet.</p>
+            </div>
+
+        </div>
+
+
+        <!-- Resolution Summary -->
+        <div class="chart-card">
+
+            <h3>Resolution Summary</h3>
+
+            <p>
+                Overall progress of feedback resolution.
+            </p>
+
+
+            <div class="trend-display">
+
+                <div class="trend-arrow">
+                    ↑
+                </div>
+
+                <div>
+
+                    <strong id="adminResolutionSummary">
+                        No feedback has been submitted yet.
+                    </strong>
+
+                    <p>
+                        The remaining feedback is currently under review
+                        or in progress.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <footer class="app-footer">
+
+        CampusLoop — Admin Panel
+        <br>
+        Student Feedback & Suggestion System
+
+    </footer>
+    <script src="js/script.js?v=database-backed-phase4"></script>
+    <script src="js/phase4.js?v=1"></script>
+
+</body>
+
+</html>

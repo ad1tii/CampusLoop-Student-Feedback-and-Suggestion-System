@@ -1,0 +1,22 @@
+{
+    "java.project.sourcePaths": [
+        "src"
+    ],
+    "java.project.outputPath": "out",
+    "java.project.referencedLibraries": [
+        {
+            "path": [
+                "${workspaceFolder}/lib/servlet-api.jar",
+                "${workspaceFolder}/lib/mssql-jdbc-13.6.0.jre11.jar"
+            ]
+        }
+    ],
+    "java.server.launchMode": "Standard",
+    "java.configuration.runtimes": [
+    {
+        "name": "JavaSE-27",
+        "path": "C:\\Users\\aditi\\Downloads\\Apps\\oracleJdk-27",
+        "default": true
+    }
+]
+}
